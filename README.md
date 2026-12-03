@@ -14,4 +14,4 @@ Highlights:
 1. It is historical data helpful for understanding how AirBnB has performed since its inception which includes its highs and lows.
 2. Key visuals include 5 KPIs : Listings, Count of cities, Hosts, Property types and reviews. Other visuals show the percentage share of listings in each city, average price of each of the rooms and average rating of the stays in each city. Then there is a matrix that shows what percentage of hosts are verified and have a profile picture, thus showing trust markers.
    
-Screenshot: 
+Screenshot: https://github.com/i-Rumi/AirBnB-Dashboard/blob/main/AirBnB%20Dashboard%20screenshot.png
